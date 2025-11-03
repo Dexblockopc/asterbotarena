@@ -1,0 +1,29 @@
+# Aster Vibe Trader - Python Dependencies
+# ==========================================
+
+# Core Dependencies
+python-dotenv==1.0.0
+requests==2.31.0
+pandas==2.1.4
+numpy==1.26.2
+
+# Technical Analysis
+ta==0.11.0
+pandas-ta==0.3.14b
+
+# Dashboard
+streamlit==1.29.0
+plotly==5.18.0
+
+# API & Data Handling
+urllib3==2.1.0
+certifi==2023.11.17
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Optional: For enhanced features
+# websockets==12.0  # For real-time price streaming
+# asyncio-mqtt==0.16.1  # For MQTT notifications
+
