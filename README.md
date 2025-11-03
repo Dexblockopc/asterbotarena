@@ -443,3 +443,5 @@ AI Model Size:         671B parameters (industry-leading)
 
 *Built with ❤️ for the Aster Vibe Trading Arena*
 
+#   a s t e r b o t a r e n a  
+ 
